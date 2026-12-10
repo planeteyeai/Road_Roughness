@@ -42,7 +42,7 @@ DEFAULT_BIN_KM=0.100
 
 ### 1. GEE_PROJECT
 ```
-Example: arctic-hybrid-462806-c9
+Example: ee-tukaramtanpure4
 ```
 **What it is:** Your Google Cloud project ID that has Earth Engine enabled
 
