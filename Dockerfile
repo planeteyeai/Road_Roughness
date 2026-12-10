@@ -77,7 +77,7 @@ EXPOSE 8000
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
-    CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/config')" || exit 1
+    CMD python -c "import os,urllib.request; urllib.request.urlopen('http://localhost:%s/api/config' % os.environ.get('PORT', os.environ.get('RR_PORT', '8000')))" || exit 1
 
 # Run the application
 CMD ["python", "main.py"]
