@@ -25,7 +25,7 @@ Open: https://console.cloud.google.com
 ### Step 1.2: Select or Create Project
 
 - Click on project dropdown at the top
-- Either select your existing project: `arctic-hybrid-462806-c9`
+- Either select your existing project: `ee-tukaramtanpure4`
 - Or create a new project
 
 ### Step 1.3: Create Service Account
@@ -164,7 +164,7 @@ Before:
 GEE_SERVICE_ACCOUNT_JSON=YOUR_SERVICE_ACCOUNT_JSON_HERE
 
 After:
-GEE_SERVICE_ACCOUNT_JSON={"type":"service_account","project_id":"arctic-hybrid-462806-c9",...}
+GEE_SERVICE_ACCOUNT_JSON={"type":"service_account","project_id":"ee-tukaramtanpure4",...}
 ```
 
 ### Step 4.5: Paste Variables
@@ -241,7 +241,7 @@ You should see JSON like:
 ```json
 {
   "version": "1.6",
-  "gee_project": "arctic-hybrid-462806-c9",
+  "gee_project": "ee-tukaramtanpure4",
   ...
 }
 ```
